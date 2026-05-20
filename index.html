@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Masriyah & Budi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <button id="music-btn" class="music-control" onclick="toggleMusic()">🎵</button>
+    <audio id="wedding-audio" loop>
+        <source src="audio/music.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <section id="cover" class="hero-section floral-hero">
+        <div class="hero-box text-center reveal active">
+            <p class="welcome-text">Welcome To</p>
+            <h1 class="main-title">THE WEDDING</h1>
+            
+            <div class="avatar-container">
+                <img src="image/couple.png" alt="Masriyah & Budi Avatar" class="img-avatar">
+            </div>
+
+            <h2 class="couple-name-cover">Masriyah & Budi</h2>
+            <p class="wedding-date-main">Senin, 1 Juni 2026</p>
+
+            <div class="countdown-wrapper">
+                <div class="countdown-box"><span id="days">00</span><p>DAYS</p></div>
+                <div class="countdown-box"><span id="hours">00</span><p>HOURS</p></div>
+                <div class="countdown-box"><span id="minutes">00</span><p>MINUTES</p></div>
+                <div class="countdown-box"><span id="seconds">00</span><p>SECONDS</p></div>
+            </div>
+
+            <a href="#quote" class="btn-open-gate" onclick="startBridesmaidFeatures()">
+                <span class="icon-mail">✉</span> Buka Undangan
+            </a>
+        </div>
+    </section>
+
+    <section id="quote" class="section-padding content-section">
+        <div class="container text-center reveal">
+            <div class="quote-container">
+                <p class="arabic-text">وَمِنْ اٰيٰتِهٖٓ اَنْ خَلَقَ لَكُمْ mِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْٓا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةً ۗ اِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّقَوْmٍ يَّتَفَكَّرُوْنَ</p>
+                <p class="quote-translation">
+                    "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."
+                </p>
+                <h4 class="quote-source">Qs. Ar-Rum Ayat 21</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="mempelai" class="section-padding content-section">
+        <div class="container couple-flex-layout">
+            
+            <div class="arch-card-left text-center reveal">
+                <div class="arch-border has-floral">
+                    <h3 class="arch-title">OUR WEDDING INVITATION</h3>
+                    <img src="image/couple.png" alt="Couple" class="arch-avatar">
+                    <h2 class="romantic-font">Masriyah & Budi</h2>
+                    <span class="badge-date">Senin, 1 Juni 2026</span>
+                </div>
+            </div>
+
+            <div class="details-card-right reveal">
+                <div class="white-elegant-box text-center">
+                    <h3 class="section-sub-title">Bride & Groom</h3>
+                    <p class="opening-salutation">Tanpa mengurangi rasa hormat, kami bermaksud mengundang Bapak/Ibu/Saudara/I untuk menghadiri acara pernikahan kami :</p>
+                    
+                    <div class="profile-box">
+                        <div class="circle-frame">
+                            <img src="image/bride.jpg" alt="Masriyah">
+                        </div>
+                        <h3 class="couple-name-text">Masriyah / Ria</h3>
+                        <p class="parents-info">Putri Ke - 4 Bapak Marhawi (alm) / Taryo (Rt. Ayo) & Ibu Napsiyah / Ciah</p>
+                    </div>
+
+                    <div class="ampersand-divider">&</div>
+
+                    <div class="profile-box">
+                        <div class="circle-frame">
+                            <img src="image/groom.jpg" alt="Budi Nur Alim">
+                        </div>
+                        <h3 class="couple-name-text">Budi Nur Alim / Budi</h3>
+                        <p class="parents-info">Putra Ke - 2 Bapak Sukari & Ibu Sumini</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="acara" class="section-padding content-section">
+        <div class="container event-flex-layout">
+            
+            <div class="event-left-card reveal">
+                <div class="arch-border has-floral text-center">
+                    <h2 class="romantic-font" style="font-size: 2.5rem; margin-bottom:15px;">Wedding Event</h2>
+                    <span class="badge-date green-badge">Senin, 1 Juni 2026</span>
+                    
+                    <div class="schedule-grid">
+                        <div class="schedule-item">
+                            <h4>Akad</h4>
+                            <p>Pukul 10:00 WIB</p>
+                        </div>
+                        <div class="schedule-item">
+                            <h4>Resepsi</h4>
+                            <p>Pukul 08:00 WIB</p>
+                        </div>
+                    </div>
+
+                    <div class="location-details">
+                        <div class="map-icon">📍</div>
+                        <p>Kp. Bojong kamal Ds. Bojong kamal RT.002 RW.003 Kec. Legok Kab. Tangerang</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-right-card reveal">
+                <div class="map-wrapper">
+                    <iframe src="https://maps.google.com/maps?q=Legok%20Tangerang&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0; min-height: 320px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="text-center" style="margin-top: 15px;">
+                    <a href="https://maps.google.com/maps?q=Legok%20Tangerang" target="_blank" class="btn-action">Buka Google Maps</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="galeri" class="section-padding content-section">
+        <div class="container reveal">
+            <h2 class="gallery-main-title text-center">Wedding Galery</h2>
+            <div class="custom-gallery-layout">
+                <div class="gallery-colum-left">
+                    <div class="img-frame frame-landscape"><img src="image/gallery1.jpg" alt="Galeri Pernikahan 1"></div>
+                    <div class="img-frame frame-portrait-small"><img src="image/gallery2.jpg" alt="Galeri Pernikahan 2"></div>
+                </div>
+                <div class="gallery-colum-right">
+                    <div class="img-frame frame-portrait-large"><img src="image/gallery3.jpg" alt="Galeri Pernikahan 3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rsvp" class="section-padding content-section">
+        <div class="container max-width-md reveal">
+            <div class="rsvp-header text-center">
+                <h2 class="rsvp-title">Reservasi</h2>
+                <p class="rsvp-subtitle">Buku Tamu</p>
+            </div>
+
+            <div class="attendance-counter-box">
+                <div class="counter-side item-hadir">
+                    <span class="count-num" id="count-hadir-val">1</span>
+                    <p>✓ HADIR</p>
+                </div>
+                <div class="counter-side item-absen">
+                    <span class="count-num" id="count-absen-val">0</span>
+                    <p>✕ TIDAK HADIR</p>
+                </div>
+            </div>
+
+            <div class="ucapan-container-feed" id="ucapan-box">
+                <div class="feed-item">
+                    <div class="feed-head">
+                        <strong>Bang ajid</strong>
+                        <span class="badge-status-attend">Hadir</span>
+                    </div>
+                    <p class="feed-text">Mantap</p>
+                </div>
+            </div>
+
+            <div class="rsvp-form-card">
+                <form id="form-pernikahan" onsubmit="submitRSVP(event)">
+                    <div class="input-block">
+                        <label>NAMA</label>
+                        <input type="text" id="input-nama" placeholder="Nama lengkap" required>
+                    </div>
+                    <div class="input-block">
+                        <label>UCAPAN</label>
+                        <textarea id="input-ucapan" rows="3" placeholder="Tulis ucapan..." required></textarea>
+                    </div>
+                    <div class="input-block">
+                        <label>KEHADIRAN</label>
+                        <div class="radio-flex">
+                            <label class="radio-label">
+                                <input type="radio" name="kehadiran-opt" value="Hadir" checked> Hadir
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="kehadiran-opt" value="Tidak Hadir"> Tidak Hadir
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit-rsvp">
+                        <span>🚀</span> Kirim
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="gift" class="section-padding content-section">
+        <div class="container reveal">
+            <div class="gift-layout-flex">
+                
+                <div class="gift-text-info text-center">
+                    <h2 class="gallery-main-title">Wedding Gift</h2>
+                    <p class="gift-paragraph">Do'a Restu Anda Merupakan karunia yang sangat berarti bagi kami, Namun jika memberi adalah tanda kasih Anda, Anda dapat memberi Gift</p>
+                    <div class="gift-icon-box">🎁</div>
+                </div>
+
+                <div class="gift-cards-grid">
+                    <div class="bank-card text-center">
+                        <div class="bank-logo-placeholder">
+                            <span class="bca-text-style">BCA</span>
+                        </div>
+                        <h4 class="owner-name">Budi Nur Alim</h4>
+                        <p class="account-num-text" id="rek-budi">5865195921</p>
+                        <button class="btn-action btn-sm" onclick="copyAccountNumber('rek-budi')">Salin No. Rekening</button>
+                    </div>
+
+                    <div class="bank-card text-center">
+                        <div class="bank-logo-placeholder">
+                            <span class="bca-text-style">BCA</span>
+                        </div>
+                        <h4 class="owner-name">Masriyah</h4>
+                        <p class="account-num-text" id="rek-masriyah">8831146940</p>
+                        <button class="btn-action btn-sm" onclick="copyAccountNumber('rek-masriyah')">Salin No. Rekening</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="wedding-footer text-center">
+        <p>Design By @Al_azid98</p>
+        <p>Order WA/0851-2361-1315</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
